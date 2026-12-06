@@ -1,0 +1,26 @@
+[
+  {
+    "title": "Railway signals",
+    "content": "Railway signals communicate movement authority. A red signal requires a train to stop and wait for permission to proceed."
+  },
+  {
+    "title": "Station platforms",
+    "content": "A platform is the raised area beside railway tracks where passengers wait, board trains, and leave trains."
+  },
+  {
+    "title": "Passenger coaches",
+    "content": "Passenger trains are formed from coaches. Coach numbering helps passengers locate the correct part of a train."
+  },
+  {
+    "title": "Railway tickets",
+    "content": "A valid railway ticket records or proves authorization for a passenger journey and should match the applicable travel details."
+  },
+  {
+    "title": "Train travel",
+    "content": "A train is a connected set of vehicles that runs on railway tracks, may carry passengers in coaches, and serves railway stations."
+  },
+  {
+    "title": "Puzzle fairness",
+    "content": "A fair puzzle provides enough information for one logical answer. Hints should become progressively clearer without changing the answer."
+  }
+]

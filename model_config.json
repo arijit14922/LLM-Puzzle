@@ -1,0 +1,12 @@
+{
+  "provider": "Groq",
+  "model": "openai/gpt-oss-20b",
+  "orchestration": "LangChain",
+  "temperature_journey": 0.55,
+  "temperature_hint": 0.35,
+  "temperature_feedback": 0.4,
+  "max_output_tokens": 900,
+  "rag_source": "railway_knowledge.json",
+  "answer_authority": "deterministic Python engine",
+  "demo_mode": false
+}
